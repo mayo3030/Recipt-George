@@ -1,0 +1,5 @@
+{
+  "name": "Soma Healthcare Invoice Generator",
+  "description": "An automated invoice generation tool that parses unstructured patient data using Gemini AI to create professional Soma Healthcare tax invoices and receipts.",
+  "requestFramePermissions": []
+}
